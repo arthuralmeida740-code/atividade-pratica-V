@@ -1,0 +1,124 @@
+﻿/* Fundo geral */
+
+body {
+    background-color: #000000;
+    color: #ffffff;
+    min-height: 100vh;
+}
+
+/* Área principal */
+
+.container {
+    max-width: 800px;
+}
+
+/* Cards */
+
+.card,
+.post {
+    background-color: #121212;
+    padding: 20px;
+    border-radius: 15px;
+    margin-top: 20px;
+
+    border: 1px solid #2a2a2a;
+
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+/* Títulos */
+
+h1 {
+    text-align: center;
+    color: #f47521;
+}
+
+h2,
+h3,
+h4 {
+    color: #ffffff;
+}
+
+/* Menu */
+
+.menu {
+    background-color: #121212;
+
+    padding: 10px 20px;
+
+    margin-top: 15px;
+
+    border-radius: 15px;
+
+    border: 1px solid #2a2a2a;
+}
+
+/* Avatar */
+
+.avatar {
+    width: 70px;
+    height: 70px;
+
+    border-radius: 50%;
+
+    border: 3px solid #f47521;
+}
+
+/* Nome de usuário */
+
+.usuario {
+    color: #a1a1aa;
+}
+
+/* Interações */
+
+.interacoes {
+    color: #f47521;
+    font-weight: bold;
+    margin-top: 10px;
+}
+
+/* Campos */
+
+input,
+select,
+textarea {
+    background-color: #1a1a1a !important;
+    color: white !important;
+
+    border: 1px solid #333 !important;
+}
+
+/* Botões */
+
+button {
+    background-color: #f47521 !important;
+
+    border: none !important;
+
+    color: white !important;
+
+    font-weight: bold;
+}
+
+button:hover {
+    background-color: #ff8c3a !important;
+}
+
+/* Links */
+
+a {
+    color: #f47521;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ff8c3a;
+}
+
+/* Espaçamento */
+
+.post {
+    margin-bottom: 20px;
+}
